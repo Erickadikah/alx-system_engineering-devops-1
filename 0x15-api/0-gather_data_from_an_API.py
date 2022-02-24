@@ -6,6 +6,8 @@ if __name__ == '__main__':
     import requests
     from sys import argv
 
+import utils.transport
+import utils.session
     emp_id = argv[1]
     total_todos = 0
     done_todos = 0
